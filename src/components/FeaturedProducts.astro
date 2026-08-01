@@ -1,0 +1,53 @@
+---
+import { products } from "../data/products";
+import ProductCard from "./ProductCard.astro";
+import SectionTitle from "./SectionTitle.astro";
+---
+
+<section>
+
+<div class="container">
+
+<SectionTitle
+title="Produk Unggulan"
+subtitle="Beberapa koleksi pilihan dari KIDZTRO."/>
+
+<div class="grid">
+
+{products.map(product=>(
+
+<ProductCard
+product={product}
+/>
+
+))}
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+}
+
+@media(max-width:900px){
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</style>

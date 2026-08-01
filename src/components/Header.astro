@@ -1,0 +1,128 @@
+---
+import { site } from "../data/site";
+---
+<header class="header">
+  <div class="container">
+
+    <div class="logo">
+      KIDZTRO
+    </div>
+
+    <nav class="menu">
+      <a href="/">Beranda</a>
+      <a href="/perempuan">Perempuan</a>
+      <a href="/lakilaki">Laki-laki</a>
+      <a href="/couple">Couple</a>
+      <a href="/produk">Produk</a>
+      <a href="/tentang">Tentang</a>
+      <a href="/kontak">Kontak</a>
+    </nav>
+
+    <div class="buttons">
+      <a href={site.shopee} class="btn shopee" target="_blank">
+        Shopee
+      </a>
+
+      <a href={site.whatsapp} class="btn wa" target="_blank">
+        WhatsApp
+      </a>
+    </div>
+
+  </div> <!-- INI YANG HILANG -->
+
+</header>
+
+<style>
+
+.header{
+
+    position:sticky;
+    top:0;
+
+    background:white;
+
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+
+    z-index:999;
+
+}
+
+.container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px;
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:800;
+
+    color:#ff3131;
+
+}
+
+.menu{
+
+    display:flex;
+
+    gap:28px;
+
+}
+
+.menu a{
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.menu a:hover{
+
+    color:#ff3131;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.btn{
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    color:white;
+
+}
+
+.shopee{
+
+    background:#ff3131;
+
+}
+
+.wa{
+
+    background:#2bb741;
+
+}
+
+</style>

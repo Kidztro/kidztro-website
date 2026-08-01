@@ -1,0 +1,185 @@
+---
+import SectionTitle from "./SectionTitle.astro";
+---
+<section class="categories">
+
+<div class="container">
+
+<SectionTitle
+title="Belanja Berdasarkan Kategori"
+subtitle="Temukan koleksi terbaik KIDZTRO sesuai kebutuhan si kecil."
+/>
+
+<div class="category-grid">
+
+<a href="#" class="category-card">
+
+<div class="category-image">
+
+👧
+
+</div>
+
+<div class="category-content">
+
+<h3>Perempuan</h3>
+
+<p>Dress • Setelan • Rok • Kaos</p>
+
+<span>Jelajahi →</span>
+
+</div>
+
+</a>
+
+<a href="#" class="category-card">
+
+<div class="category-image">
+
+👦
+
+</div>
+
+<div class="category-content">
+
+<h3>Laki-laki</h3>
+
+<p>Kaos • Celana • Setelan</p>
+
+<span>Jelajahi →</span>
+
+</div>
+
+</a>
+
+<a href="#" class="category-card">
+
+<div class="category-image">
+
+👨‍👩‍👧
+
+</div>
+
+<div class="category-content">
+
+<h3>Couple</h3>
+
+<p>Outfit Serasi Keluarga</p>
+
+<span>Jelajahi →</span>
+
+</div>
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.categories{
+
+background:var(--light);
+
+}
+
+.section-header{
+
+margin-bottom:60px;
+
+}
+
+.category-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+}
+
+.category-card{
+
+background:white;
+
+border-radius:24px;
+
+overflow:hidden;
+
+transition:.35s;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.category-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+.category-image{
+
+height:220px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:80px;
+
+background:linear-gradient(135deg,#ffecec,#ffffff);
+
+}
+
+.category-content{
+
+padding:25px;
+
+}
+
+.category-content h3{
+
+font-size:24px;
+
+margin-bottom:10px;
+
+color:var(--primary);
+
+}
+
+.category-content p{
+
+color:#666;
+
+margin-bottom:18px;
+
+}
+
+.category-content span{
+
+font-weight:700;
+
+color:var(--primary);
+
+}
+
+@media(max-width:900px){
+
+.category-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</style>

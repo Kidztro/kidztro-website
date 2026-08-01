@@ -1,0 +1,100 @@
+---
+interface Props {
+  image: string;
+  title: string;
+  price: string;
+  link: string;
+}
+
+const { image, title, price, link } = Astro.props;
+---
+
+<a href={link} class="card" target="_blank">
+
+  <img src={image} alt={title} />
+
+  <div class="content">
+
+    <h3>{title}</h3>
+
+    <p>{price}</p>
+
+    <span>Lihat di Shopee →</span>
+
+  </div>
+
+</a>
+
+<style>
+
+.card{
+
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+transition:.3s;
+
+display:block;
+
+text-decoration:none;
+
+color:#333;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.card img{
+
+width:100%;
+
+aspect-ratio:1/1;
+
+object-fit:cover;
+
+}
+
+.content{
+
+padding:20px;
+
+}
+
+.content h3{
+
+font-size:20px;
+
+margin-bottom:10px;
+
+}
+
+.content p{
+
+font-size:22px;
+
+font-weight:bold;
+
+color:#FB2943;
+
+margin-bottom:15px;
+
+}
+
+.content span{
+
+font-weight:700;
+
+color:#FB2943;
+
+}
+
+</style>

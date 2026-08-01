@@ -1,0 +1,64 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import Header from "../components/Header.astro";
+import FeaturedProducts from "../components/FeaturedProducts.astro";
+import CategoryFilter from "../components/CategoryFilter.astro";
+---
+
+<MainLayout
+  title="Semua Produk | KIDZTRO"
+  description="Katalog lengkap fashion anak KIDZTRO">
+
+<Header />
+
+<section class="page-hero">
+
+  <div class="container">
+
+    <h1>Semua Produk</h1>
+
+    <p>
+      Temukan koleksi fashion anak terbaik dari KIDZTRO.
+    </p>
+
+  </div>
+
+</section>
+
+<CategoryFilter />
+
+<FeaturedProducts />
+
+</MainLayout>
+
+<style>
+
+.page-hero{
+
+padding:80px 20px 40px;
+
+text-align:center;
+
+background:#FFF8F8;
+
+}
+
+.page-hero h1{
+
+font-size:48px;
+
+margin-bottom:15px;
+
+color:#FF0000;
+
+}
+
+.page-hero p{
+
+font-size:18px;
+
+color:#666;
+
+}
+
+</style>
